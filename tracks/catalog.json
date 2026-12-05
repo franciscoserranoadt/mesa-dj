@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "genres": [
   {
    "id": "techno",
@@ -2589,12 +2589,12 @@
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
    "bpm": 150,
-   "key": "C# min",
-   "camelot": "12A",
-   "duration": 205.4,
+   "key": "F min",
+   "camelot": "4A",
+   "duration": 218.2,
    "file": "tracks/hardstyle/01-phoenix.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 136,
    "sections": [
     {
      "name": "intro1",
@@ -2614,21 +2614,21 @@
     {
      "name": "break",
      "bar": 48,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
+     "bar": 112,
      "bars": 8
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 120,
      "bars": 16
     }
    ],
@@ -2639,13 +2639,13 @@
    "title": "Glory",
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
-   "bpm": 150,
-   "key": "G min",
-   "camelot": "6A",
-   "duration": 205.4,
+   "bpm": 154,
+   "key": "A min",
+   "camelot": "8A",
+   "duration": 212.55,
    "file": "tracks/hardstyle/02-glory.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 136,
    "sections": [
     {
      "name": "intro1",
@@ -2660,26 +2660,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 16
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 48,
-     "bars": 24
+     "bar": 64,
+     "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
+     "bar": 112,
      "bars": 8
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 120,
      "bars": 16
     }
    ],
@@ -2690,10 +2690,10 @@
    "title": "Untamed Spirit",
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
-   "bpm": 150,
-   "key": "B min",
-   "camelot": "10A",
-   "duration": 205.4,
+   "bpm": 148,
+   "key": "D min",
+   "camelot": "7A",
+   "duration": 208.17,
    "file": "tracks/hardstyle/03-untamed-spirit.mp3",
    "firstBeat": 0.0,
    "bars": 128,
@@ -2716,17 +2716,17 @@
     {
      "name": "break",
      "bar": 48,
-     "bars": 24
+     "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 64,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
-     "bars": 8
+     "bar": 96,
+     "bars": 16
     },
     {
      "name": "outro1",
@@ -2741,13 +2741,13 @@
    "title": "Beyond the Sky",
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
-   "bpm": 150,
-   "key": "B min",
-   "camelot": "10A",
-   "duration": 205.4,
+   "bpm": 152,
+   "key": "G min",
+   "camelot": "6A",
+   "duration": 215.34,
    "file": "tracks/hardstyle/04-beyond-the-sky.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 136,
    "sections": [
     {
      "name": "intro1",
@@ -2767,21 +2767,21 @@
     {
      "name": "break",
      "bar": 48,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
+     "bar": 112,
      "bars": 8
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 120,
      "bars": 16
     }
    ],
@@ -2792,13 +2792,13 @@
    "title": "Titanium Heart",
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
-   "bpm": 150,
+   "bpm": 156,
    "key": "E min",
    "camelot": "9A",
-   "duration": 205.4,
+   "duration": 209.83,
    "file": "tracks/hardstyle/05-titanium-heart.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 136,
    "sections": [
     {
      "name": "intro1",
@@ -2813,26 +2813,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 16
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 48,
-     "bars": 24
+     "bar": 64,
+     "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
+     "bar": 112,
      "bars": 8
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 120,
      "bars": 16
     }
    ],
@@ -2844,8 +2844,8 @@
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
    "bpm": 150,
-   "key": "G# min",
-   "camelot": "1A",
+   "key": "C min",
+   "camelot": "5A",
    "duration": 205.4,
    "file": "tracks/hardstyle/06-eternal.mp3",
    "firstBeat": 0.0,
@@ -2869,17 +2869,17 @@
     {
      "name": "break",
      "bar": 48,
-     "bars": 24
+     "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 64,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
-     "bars": 8
+     "bar": 96,
+     "bars": 16
     },
     {
      "name": "outro1",
@@ -2895,12 +2895,12 @@
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
    "bpm": 150,
-   "key": "C# min",
-   "camelot": "12A",
-   "duration": 205.4,
+   "key": "A# min",
+   "camelot": "3A",
+   "duration": 218.2,
    "file": "tracks/hardstyle/07-ascension.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 136,
    "sections": [
     {
      "name": "intro1",
@@ -2920,21 +2920,21 @@
     {
      "name": "break",
      "bar": 48,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
+     "bar": 112,
      "bars": 8
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 120,
      "bars": 16
     }
    ],
@@ -2945,13 +2945,13 @@
    "title": "Legend",
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
-   "bpm": 150,
-   "key": "C# min",
-   "camelot": "12A",
-   "duration": 205.4,
+   "bpm": 155,
+   "key": "F# min",
+   "camelot": "11A",
+   "duration": 211.18,
    "file": "tracks/hardstyle/08-legend.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 136,
    "sections": [
     {
      "name": "intro1",
@@ -2966,26 +2966,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 16
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 48,
-     "bars": 24
+     "bar": 64,
+     "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
+     "bar": 112,
      "bars": 8
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 120,
      "bars": 16
     }
    ],
@@ -2996,13 +2996,13 @@
    "title": "Night Warriors",
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
-   "bpm": 150,
-   "key": "F min",
-   "camelot": "4A",
-   "duration": 205.4,
+   "bpm": 151,
+   "key": "G# min",
+   "camelot": "1A",
+   "duration": 216.76,
    "file": "tracks/hardstyle/09-night-warriors.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 136,
    "sections": [
     {
      "name": "intro1",
@@ -3022,21 +3022,21 @@
     {
      "name": "break",
      "bar": 48,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
+     "bar": 112,
      "bars": 8
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 120,
      "bars": 16
     }
    ],
@@ -3047,10 +3047,10 @@
    "title": "Eternal Flame",
    "genre": "hardstyle",
    "genreLabel": "Hardstyle",
-   "bpm": 150,
-   "key": "A min",
-   "camelot": "8A",
-   "duration": 205.4,
+   "bpm": 149,
+   "key": "B min",
+   "camelot": "10A",
+   "duration": 206.77,
    "file": "tracks/hardstyle/10-eternal-flame.mp3",
    "firstBeat": 0.0,
    "bars": 128,
@@ -3073,17 +3073,17 @@
     {
      "name": "break",
      "bar": 48,
-     "bars": 24
+     "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 64,
      "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 104,
-     "bars": 8
+     "bar": 96,
+     "bars": 16
     },
     {
      "name": "outro1",
