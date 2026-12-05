@@ -44,6 +44,15 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .master-bpm small { font-size: 9px; letter-spacing: .15em; color: var(--mute); }
 .master-bpm span { font-family: var(--mono); font-weight: 700; font-size: clamp(14px, 3vh, 20px); color: var(--hot); text-shadow: 0 0 calc(10px * var(--glow)) color-mix(in srgb, var(--hot) 60%, transparent); }
 .top-actions { display: flex; gap: 6px; }
+.top-center { gap: 10px; align-items: center; }
+.phase { display: flex; align-items: center; gap: 6px; }
+.phase small { font-size: 9px; letter-spacing: .15em; color: var(--mute); }
+.ph-track { position: relative; width: clamp(70px, 14vw, 160px); height: 10px; border-radius: 5px; background: rgba(0,0,0,.45); border: 1px solid var(--line);
+  background-image: linear-gradient(90deg, transparent calc(50% - 1px), rgba(255,255,255,.5) calc(50% - 1px), rgba(255,255,255,.5) calc(50% + 1px), transparent calc(50% + 1px)); }
+.ph-track i { position: absolute; top: 1px; bottom: 1px; width: 10px; margin-left: -5px; left: var(--x, 50%); border-radius: 3px; background: #ff9f0a; box-shadow: 0 0 8px #ff9f0a; }
+.phase.ok .ph-track i { background: #24e07a; box-shadow: 0 0 10px #24e07a; }
+.phase.off { opacity: .35; } .phase.off .ph-track i { display: none; }
+@media (orientation: portrait) { .phase small { display: none; } .ph-track { width: 56px; } }
 .tbtn { display: inline-flex; align-items: center; gap: 6px; height: clamp(28px, 6vh, 38px); padding: 0 12px; border-radius: 10px;
   border: 1px solid var(--line); background: rgba(255,255,255,.04); font-size: 12px; font-weight: 600; letter-spacing: .04em; }
 .tbtn:active { transform: scale(.96); }
@@ -182,14 +191,15 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .xfader { --c: var(--hot); }
 
 /* ---------- hojas (biblioteca / skins) ---------- */
-.sheet { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: max(10px, env(safe-area-inset-top)) 10px 10px;
+.sheet { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; grid-template-rows: minmax(0, 1fr); grid-template-columns: minmax(0, 1fr); padding: max(10px, env(safe-area-inset-top)) 10px 10px;
   background: rgba(0,0,0,.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: fadein .2s; }
 .sheet[hidden] { display: none; }
 @keyframes fadein { from { opacity: 0; } }
 .sheet-card { width: min(980px, 100%); max-height: 100%; display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 18px;
   background: linear-gradient(180deg, color-mix(in srgb, var(--bg1) 92%, #fff 3%), var(--bg0)); border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0,0,0,.6); animation: up .25s; }
 @keyframes up { from { transform: translateY(20px); opacity: 0; } }
-.sheet-card.lib { height: 100%; }
+.sheet-card.lib { height: 100%; min-height: 0; }
+.sheet-card { min-height: 0; overflow: hidden; }
 .sheet-head { display: flex; align-items: center; gap: 10px; }
 .sheet-head h2 { margin: 0; font-size: 18px; letter-spacing: .04em; margin-right: auto; }
 .close { width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--line); font-size: 14px; }
@@ -202,7 +212,10 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .tabs button em { font-style: normal; opacity: .6; margin-left: 4px; font-size: 10px; }
 .lib-hint { font-size: 11px; color: var(--mute); min-height: 14px; }
 .lib-hint b { color: var(--hot); }
-.lib-list { overflow-y: auto; flex: 1; min-height: 0; display: grid; align-content: start; gap: 4px; padding-right: 2px; }
+.lib-list { overflow-y: auto; flex: 1 1 0; min-height: 0; display: grid; align-content: start; gap: 4px; padding-right: 2px;
+  touch-action: pan-y; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.tabs { touch-action: pan-x; }
+.skin-grid, .settings { touch-action: pan-y; }
 .row { display: grid; grid-template-columns: 26px 1fr auto auto auto auto auto; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 12px; background: rgba(255,255,255,.03); border: 1px solid transparent; }
 .row:hover { border-color: var(--line); }
 .row .n { color: var(--mute); font-family: var(--mono); font-size: 11px; text-align: right; }
@@ -216,6 +229,7 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .row.loaded-a { border-color: color-mix(in srgb, var(--a) 60%, transparent); }
 .row.loaded-b { border-color: color-mix(in srgb, var(--b) 60%, transparent); }
 
+.sheet-card:not(.lib) { overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; }
 .skin-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
 .skin { border-radius: 14px; padding: 10px; border: 2px solid transparent; text-align: left; display: grid; gap: 8px; background: var(--sbg); }
 .skin.on { border-color: var(--hot); }

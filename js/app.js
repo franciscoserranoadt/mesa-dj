@@ -120,7 +120,7 @@ function buildFx(deck) {
 class Deck {
   constructor(i) {
     this.i = i; this.buffer = null; this.meta = null; this.src = null; this.srcGain = null;
-    this.playing = false; this.offset = 0; this.t0 = 0; this.pitch = 0; this.nudge = 0;
+    this.playing = false; this.offset = 0; this.t0 = 0; this.curRate = 1; this.pitch = 0; this.nudge = 0;
     this.cue = 0; this.hot = [null, null, null, null]; this.loop = null; this.sync = false;
     this.fxOn = null; this.fxWet = 0.5; this.wave = null; this.loading = false;
     this.ui = {};
@@ -172,42 +172,46 @@ class Deck {
   }
 
   // ---- posición y transporte
-  position() {
+  // Todo cambio (arrancar, parar, saltar, cambiar tempo) se programa LA segundos en el futuro.
+  // Así el audio real y la posición calculada coinciden al milisegundo, también en Android,
+  // donde el audio se procesa por bloques y "ahora" no es exacto.
+  posAt(time) {
     if (!this.buffer) return 0;
     if (!this.playing || !ctx) return this.offset;
-    let p = this.offset + (ctx.currentTime - this.t0) * this.effRate;
+    let p = this.offset + Math.max(0, time - this.t0) * this.curRate;
     if (this.loop && this.loop.active) {
       const { a, b } = this.loop;
       if (p > b) p = a + ((p - a) % (b - a));
     }
     return Math.min(p, this.duration);
   }
+  position() { return this.posAt(ctx ? ctx.currentTime : 0); }
   reanchor() {
-    if (!this.playing) return;
-    this.offset = this.position(); this.t0 = ctx.currentTime;
-    if (this.src) this.src.playbackRate.setTargetAtTime(this.effRate, ctx.currentTime, 0.01);
+    if (!this.playing || !this.src) return;
+    const when = ctx.currentTime + LA;
+    this.offset = this.posAt(when); this.t0 = when; this.curRate = this.effRate;
+    this.src.playbackRate.setValueAtTime(this.curRate, when);
   }
-  startSource() {
-    const now = ctx.currentTime;
+  startSource(when) {
     const src = ctx.createBufferSource(), g = ctx.createGain();
     src.buffer = this.buffer; src.playbackRate.value = this.effRate;
     if (this.loop && this.loop.active) { src.loop = true; src.loopStart = this.loop.a; src.loopEnd = this.loop.b; }
-    g.gain.setValueAtTime(0, now); g.gain.linearRampToValueAtTime(1, now + 0.006);
+    g.gain.setValueAtTime(0, when); g.gain.linearRampToValueAtTime(1, when + 0.005);
     src.connect(g); g.connect(this.n.trim);
-    src.start(now, clamp(this.offset, 0, this.duration - 0.01));
+    src.start(when, clamp(this.offset, 0, this.duration - 0.01));
     src.onended = () => {
       if (this.src === src && this.playing && !(this.loop && this.loop.active)) {
         this.playing = false; this.offset = this.duration; this.src = null; refreshDeck(this);
       }
     };
-    this.src = src; this.srcGain = g; this.t0 = now;
+    this.src = src; this.srcGain = g; this.t0 = when; this.curRate = this.effRate;
   }
-  stopSource() {
+  stopSource(when) {
     if (!this.src) return;
-    const now = ctx.currentTime, src = this.src, g = this.srcGain;
-    g.gain.cancelScheduledValues(now); g.gain.setValueAtTime(g.gain.value, now); g.gain.linearRampToValueAtTime(0, now + 0.008);
-    try { src.stop(now + 0.012); } catch (e) {}
-    setTimeout(() => { try { src.disconnect(); g.disconnect(); } catch (e) {} }, 100);
+    const src = this.src, g = this.srcGain;
+    g.gain.setValueAtTime(1, when); g.gain.linearRampToValueAtTime(0, when + 0.005);
+    try { src.stop(when + 0.008); } catch (e) {}
+    setTimeout(() => { try { src.disconnect(); g.disconnect(); } catch (e) {} }, (LA + 0.3) * 1000);
     this.src = null;
   }
   play() {
@@ -215,14 +219,19 @@ class Deck {
     ensureAudio();
     if (this.playing) return;
     if (this.offset >= this.duration - 0.05) this.offset = 0;
-    this.playing = true; this.startSource();
-    if (this.sync) this.alignPhase();
+    const when = ctx.currentTime + LA;
+    if (this.sync) { // arranca ya cuadrado con el otro plato
+      const o = decks[1 - this.i];
+      if (o.playing && o.bpm && this.bpm) this.offset = this.phaseTarget(o, when, this.offset);
+    }
+    this.playing = true; this.startSource(when);
     wakeLock(true);
     refreshDeck(this);
   }
   pause() {
     if (!this.playing) return;
-    this.offset = this.position(); this.playing = false; this.stopSource();
+    const when = ctx.currentTime + LA;
+    this.offset = this.posAt(when); this.stopSource(when); this.playing = false;
     refreshDeck(this);
   }
   toggle() { this.playing ? this.pause() : this.play(); }
@@ -230,8 +239,8 @@ class Deck {
     if (!this.buffer) return;
     t = clamp(t, 0, this.duration - 0.02);
     if (this.loop && this.loop.active && !keepLoop && (t < this.loop.a || t > this.loop.b)) this.exitLoop();
-    this.offset = t;
-    if (this.playing) { this.stopSource(); this.startSource(); }
+    if (this.playing) { const when = ctx.currentTime + LA; this.stopSource(when); this.offset = t; this.startSource(when); }
+    else this.offset = t;
   }
   snap(t) { // cuadra al beat más cercano
     if (!this.bpm) return t;
@@ -264,15 +273,16 @@ class Deck {
     const b = Math.min(this.duration - 0.01, a + beats * bl);
     this.loop = { a, b, beats, active: true };
     if (this.playing && this.src) {
-      this.offset = this.position(); this.t0 = ctx.currentTime;
-      if (this.offset > b) { this.offset = a + ((this.offset - a) % (b - a)); this.seek(this.offset, true); }
+      const at = Math.max(ctx.currentTime, this.t0), p0 = this.posAt(at);   // nunca antes del arranque programado
+      this.offset = p0; this.t0 = at;
       this.src.loop = true; this.src.loopStart = a; this.src.loopEnd = b;
+      if (p0 > b) this.seek(a + ((p0 - a) % (b - a)), true);
     }
     refreshDeck(this);
   }
   exitLoop() {
     if (!this.loop) return;
-    if (this.playing) { this.offset = this.position(); this.t0 = ctx.currentTime; if (this.src) this.src.loop = false; }
+    if (this.playing) { const at = Math.max(ctx.currentTime, this.t0); this.offset = this.posAt(at); this.t0 = at; if (this.src) this.src.loop = false; }
     this.loop.active = false; refreshDeck(this);
   }
 
@@ -318,24 +328,32 @@ class Deck {
     if (Math.abs(p) > range) { const nr = [8, 16, 50].find(r => r / 100 >= Math.abs(p)) || 50; settings.pitchRange = nr; saveSettings(); syncSettingsUI(); }
     this.pitch = p; this.reanchor(); this.updateFxTempo(); refreshDeck(this);
   }
+  // posición en la que tiene que estar este plato en 'when' para que sus beats caigan con los de 'o'
+  phaseTarget(o, when, myPos) {
+    const ph = (p, d) => ((((p - d.firstBeat) / d.beatLen) % 1) + 1) % 1;
+    let dphi = ph(o.posAt(when), o) - ph(myPos, this);
+    if (dphi > 0.5) dphi -= 1; if (dphi < -0.5) dphi += 1;
+    return myPos + dphi * this.beatLen;
+  }
   alignPhase() {
     const o = decks[1 - this.i];
-    if (!o.playing || !this.playing || !o.bpm) return;
-    const ph = d => (((d.position() - d.firstBeat) / d.beatLen) % 1 + 1) % 1;
-    let dphi = ph(o) - ph(this);
-    if (dphi > 0.5) dphi -= 1; if (dphi < -0.5) dphi += 1;
-    this.seek(this.position() + dphi * this.beatLen, true);
+    if (!o.playing || !this.playing || !o.bpm || !this.bpm) return;
+    const when = ctx.currentTime + LA;
+    const target = this.phaseTarget(o, when, this.posAt(when));
+    if (Math.abs(target - this.posAt(when)) < 0.002) return;   // ya está cuadrado
+    this.stopSource(when); this.offset = clamp(target, 0, this.duration - 0.02); this.startSource(when);
   }
 }
 function followSync(changed) {
   const other = decks[1 - changed.i];
-  if (other.sync && other.buffer && changed.buffer) other.matchTempo(changed);
+  if (other.sync && other.buffer && changed.buffer) { other.matchTempo(changed); other.alignPhase(); }
 }
 
 const decks = [new Deck(0), new Deck(1)];
 
 // ---------------------------------------------------------------- análisis de onda
 const WAVE_FPS = 150;
+const LA = 0.06;   // anticipación (s) para programar cambios de audio con precisión
 function analyse(buffer) {
   const sr = buffer.sampleRate, n = buffer.length, L = buffer.getChannelData(0), R = buffer.numberOfChannels > 1 ? buffer.getChannelData(1) : L;
   const hop = Math.round(sr / WAVE_FPS), bins = Math.ceil(n / hop);
@@ -769,6 +787,21 @@ function drawMeters() {
   }
 }
 
+// medidor de fase: separación entre los beats de A y B (centro = cuadrados)
+function drawPhase() {
+  const el = $('#phase'); if (!el) return;
+  const [A, B] = decks;
+  if (!ctx || !A.playing || !B.playing || !A.bpm || !B.bpm) { el.classList.add('off'); return; }
+  el.classList.remove('off');
+  const t = ctx.currentTime;
+  const ph = d => ((((d.posAt(t) - d.firstBeat) / d.beatLen) % 1) + 1) % 1;
+  let dphi = ph(B) - ph(A); if (dphi > 0.5) dphi -= 1; if (dphi < -0.5) dphi += 1;
+  const ms = dphi * A.beatLen / A.rate * 1000;
+  el.style.setProperty('--x', (50 + dphi * 100).toFixed(1) + '%');
+  el.classList.toggle('ok', Math.abs(ms) < 12);
+  el.title = `Desfase ${ms.toFixed(0)} ms`;
+}
+
 let lastUi = 0;
 function frame(t) {
   decks.forEach(d => {
@@ -780,6 +813,7 @@ function frame(t) {
   });
   if (t - lastUi > 120) { lastUi = t; if (rec.on) $('#recTime').textContent = fmt((performance.now() - rec.t0) / 1000); }
   drawMeters();
+  drawPhase();
   requestAnimationFrame(frame);
 }
 
@@ -929,7 +963,7 @@ function init() {
   requestAnimationFrame(frame);
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
   // demo para capturas: ?demo=1
-  if (/demo=1/.test(location.search)) window.PULSO_DEMO = { decks, loadTrack, catalog: () => catalog, applySkin, ensureAudio, openLibrary, mixer };
+  if (/demo=1/.test(location.search)) window.PULSO_DEMO = { decks, loadTrack, catalog: () => catalog, applySkin, ensureAudio, openLibrary, mixer, ctx: () => ctx, master: () => master };
 }
 document.addEventListener('DOMContentLoaded', init);
 })();
