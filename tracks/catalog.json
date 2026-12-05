@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "genres": [
   {
    "id": "techno",
@@ -38,13 +38,13 @@
    "title": "Night Pulse",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 130,
+   "bpm": 127,
    "key": "B min",
    "camelot": "10A",
-   "duration": 236.91,
+   "duration": 272.73,
    "file": "tracks/techno/01-night-pulse.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -59,26 +59,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
@@ -89,13 +89,13 @@
    "title": "Concrete",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 132,
+   "bpm": 128,
    "key": "E min",
    "camelot": "9A",
-   "duration": 233.33,
+   "duration": 270.6,
    "file": "tracks/techno/02-concrete.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -110,26 +110,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
@@ -140,13 +140,13 @@
    "title": "Line 10",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 134,
+   "bpm": 129,
    "key": "D min",
    "camelot": "7A",
-   "duration": 229.85,
+   "duration": 268.51,
    "file": "tracks/techno/03-line-10.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -161,26 +161,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
@@ -191,13 +191,13 @@
    "title": "Light Factory",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 131,
+   "bpm": 128,
    "key": "F# min",
    "camelot": "11A",
-   "duration": 235.1,
+   "duration": 270.6,
    "file": "tracks/techno/04-light-factory.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -212,26 +212,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
@@ -242,13 +242,13 @@
    "title": "Underground",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 134,
+   "bpm": 129,
    "key": "F min",
    "camelot": "4A",
-   "duration": 229.85,
+   "duration": 268.51,
    "file": "tracks/techno/05-underground.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -263,26 +263,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
@@ -293,13 +293,13 @@
    "title": "Voltage",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 131,
+   "bpm": 127,
    "key": "F# min",
    "camelot": "11A",
-   "duration": 235.1,
+   "duration": 272.73,
    "file": "tracks/techno/06-voltage.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -314,26 +314,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
@@ -344,13 +344,13 @@
    "title": "4AM Ritual",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 132,
+   "bpm": 128,
    "key": "G min",
    "camelot": "6A",
-   "duration": 233.33,
+   "duration": 270.6,
    "file": "tracks/techno/07-4am-ritual.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -365,26 +365,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
@@ -395,13 +395,13 @@
    "title": "Gearbox",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 132,
+   "bpm": 128,
    "key": "F# min",
    "camelot": "11A",
-   "duration": 233.33,
+   "duration": 270.6,
    "file": "tracks/techno/08-gearbox.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -416,26 +416,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
@@ -446,13 +446,13 @@
    "title": "Black Horizon",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 132,
+   "bpm": 128,
    "key": "G# min",
    "camelot": "1A",
-   "duration": 233.33,
+   "duration": 270.6,
    "file": "tracks/techno/09-black-horizon.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -467,26 +467,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
@@ -497,13 +497,13 @@
    "title": "Kilometre Zero",
    "genre": "techno",
    "genreLabel": "Techno",
-   "bpm": 134,
+   "bpm": 129,
    "key": "C# min",
    "camelot": "12A",
-   "duration": 229.85,
+   "duration": 268.51,
    "file": "tracks/techno/10-kilometre-zero.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 144,
    "sections": [
     {
      "name": "intro1",
@@ -518,26 +518,26 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
-     "bars": 24
+     "bar": 80,
+     "bars": 32
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 112,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 128,
      "bars": 16
     }
    ],
