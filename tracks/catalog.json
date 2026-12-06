@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "genres": [
   {
    "id": "techno",
@@ -41,10 +41,10 @@
    "bpm": 128,
    "key": "B min",
    "camelot": "10A",
-   "duration": 270.6,
+   "duration": 375.6,
    "file": "tracks/techno/01-night-pulse.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -72,13 +72,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -92,10 +107,10 @@
    "bpm": 127,
    "key": "E min",
    "camelot": "9A",
-   "duration": 272.73,
+   "duration": 378.55,
    "file": "tracks/techno/02-concrete.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -123,13 +138,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -143,10 +173,10 @@
    "bpm": 127,
    "key": "D min",
    "camelot": "7A",
-   "duration": 272.73,
+   "duration": 378.55,
    "file": "tracks/techno/03-line-10.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -174,13 +204,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -194,10 +239,10 @@
    "bpm": 129,
    "key": "A min",
    "camelot": "8A",
-   "duration": 268.51,
+   "duration": 372.69,
    "file": "tracks/techno/04-light-factory.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -225,13 +270,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -245,10 +305,10 @@
    "bpm": 128,
    "key": "F# min",
    "camelot": "11A",
-   "duration": 270.6,
+   "duration": 375.6,
    "file": "tracks/techno/05-underground.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -276,13 +336,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -296,10 +371,10 @@
    "bpm": 126,
    "key": "G min",
    "camelot": "6A",
-   "duration": 274.89,
+   "duration": 381.55,
    "file": "tracks/techno/06-voltage.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -327,13 +402,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -347,10 +437,10 @@
    "bpm": 127,
    "key": "C min",
    "camelot": "5A",
-   "duration": 272.73,
+   "duration": 378.55,
    "file": "tracks/techno/07-4am-ritual.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -378,13 +468,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -398,10 +503,10 @@
    "bpm": 129,
    "key": "F min",
    "camelot": "4A",
-   "duration": 268.51,
+   "duration": 372.69,
    "file": "tracks/techno/08-gearbox.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -429,13 +534,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -449,10 +569,10 @@
    "bpm": 126,
    "key": "C# min",
    "camelot": "12A",
-   "duration": 274.89,
+   "duration": 381.55,
    "file": "tracks/techno/09-black-horizon.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -480,13 +600,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -500,10 +635,10 @@
    "bpm": 128,
    "key": "G# min",
    "camelot": "1A",
-   "duration": 270.6,
+   "duration": 375.6,
    "file": "tracks/techno/10-kilometre-zero.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -531,13 +666,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
      "bars": 16
     },
     {
-     "name": "outro1",
+     "name": "break",
      "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
+     "bars": 24
+    },
+    {
+     "name": "outro2",
+     "bar": 168,
+     "bars": 16
+    },
+    {
+     "name": "outro1",
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -549,12 +699,12 @@
    "genre": "tech-house",
    "genreLabel": "Tech House",
    "bpm": 126,
-   "key": "F# min",
-   "camelot": "11A",
-   "duration": 244.41,
+   "key": "A min",
+   "camelot": "8A",
+   "duration": 381.55,
    "file": "tracks/tech-house/01-hot-street.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -569,26 +719,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -599,13 +764,13 @@
    "title": "Block Groove",
    "genre": "tech-house",
    "genreLabel": "Tech House",
-   "bpm": 126,
-   "key": "B min",
-   "camelot": "10A",
-   "duration": 244.41,
+   "bpm": 125,
+   "key": "D min",
+   "camelot": "7A",
+   "duration": 384.6,
    "file": "tracks/tech-house/02-block-groove.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -620,26 +785,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -650,13 +830,13 @@
    "title": "Sweat and Neon",
    "genre": "tech-house",
    "genreLabel": "Tech House",
-   "bpm": 125,
-   "key": "D min",
-   "camelot": "7A",
-   "duration": 246.36,
+   "bpm": 124,
+   "key": "G min",
+   "camelot": "6A",
+   "duration": 387.7,
    "file": "tracks/tech-house/03-sweat-and-neon.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -671,26 +851,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -701,13 +896,13 @@
    "title": "Rooftop 6AM",
    "genre": "tech-house",
    "genreLabel": "Tech House",
-   "bpm": 125,
-   "key": "F min",
-   "camelot": "4A",
-   "duration": 246.36,
+   "bpm": 126,
+   "key": "E min",
+   "camelot": "9A",
+   "duration": 381.55,
    "file": "tracks/tech-house/04-rooftop-6am.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -722,26 +917,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -752,13 +962,13 @@
    "title": "Move Your Hips",
    "genre": "tech-house",
    "genreLabel": "Tech House",
-   "bpm": 126,
-   "key": "C# min",
-   "camelot": "12A",
-   "duration": 244.41,
+   "bpm": 127,
+   "key": "C min",
+   "camelot": "5A",
+   "duration": 378.55,
    "file": "tracks/tech-house/05-move-your-hips.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -773,26 +983,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -803,13 +1028,13 @@
    "title": "Kick and Hat",
    "genre": "tech-house",
    "genreLabel": "Tech House",
-   "bpm": 127,
-   "key": "A# min",
-   "camelot": "3A",
-   "duration": 242.49,
+   "bpm": 125,
+   "key": "F min",
+   "camelot": "4A",
+   "duration": 384.6,
    "file": "tracks/tech-house/06-kick-and-hat.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -824,26 +1049,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -855,12 +1095,12 @@
    "genre": "tech-house",
    "genreLabel": "Tech House",
    "bpm": 124,
-   "key": "G min",
-   "camelot": "6A",
-   "duration": 248.34,
+   "key": "B min",
+   "camelot": "10A",
+   "duration": 387.7,
    "file": "tracks/tech-house/07-no-brakes.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -875,26 +1115,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -905,13 +1160,13 @@
    "title": "Madrid Bounce",
    "genre": "tech-house",
    "genreLabel": "Tech House",
-   "bpm": 125,
+   "bpm": 123,
    "key": "C# min",
    "camelot": "12A",
-   "duration": 246.36,
+   "duration": 390.84,
    "file": "tracks/tech-house/08-madrid-bounce.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -926,26 +1181,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -956,13 +1226,13 @@
    "title": "Afterhours Club",
    "genre": "tech-house",
    "genreLabel": "Tech House",
-   "bpm": 125,
+   "bpm": 126,
    "key": "F# min",
    "camelot": "11A",
-   "duration": 246.36,
+   "duration": 381.55,
    "file": "tracks/tech-house/09-afterhours-club.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -977,26 +1247,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -1007,13 +1292,13 @@
    "title": "Taste of Vinyl",
    "genre": "tech-house",
    "genreLabel": "Tech House",
-   "bpm": 127,
-   "key": "A min",
-   "camelot": "8A",
-   "duration": 242.49,
+   "bpm": 125,
+   "key": "G# min",
+   "camelot": "1A",
+   "duration": 384.6,
    "file": "tracks/tech-house/10-taste-of-vinyl.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 200,
    "sections": [
     {
      "name": "intro1",
@@ -1028,26 +1313,41 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 24
+     "bars": 32
     },
     {
      "name": "break",
-     "bar": 56,
+     "bar": 64,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 72,
+     "bar": 80,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 112,
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 144,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 168,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 184,
      "bars": 16
     }
    ],
@@ -1058,13 +1358,13 @@
    "title": "Microclick",
    "genre": "minimal-tech",
    "genreLabel": "Minimal Tech",
-   "bpm": 126,
+   "bpm": 124,
    "key": "A min",
    "camelot": "8A",
-   "duration": 244.41,
+   "duration": 372.21,
    "file": "tracks/minimal-tech/01-microclick.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1089,16 +1389,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1112,10 +1427,10 @@
    "bpm": 126,
    "key": "E min",
    "camelot": "9A",
-   "duration": 244.41,
+   "duration": 366.31,
    "file": "tracks/minimal-tech/02-dot-dash.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1140,16 +1455,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1161,12 +1491,12 @@
    "genre": "minimal-tech",
    "genreLabel": "Minimal Tech",
    "bpm": 123,
-   "key": "C# min",
-   "camelot": "12A",
-   "duration": 250.36,
+   "key": "C min",
+   "camelot": "5A",
+   "duration": 375.23,
    "file": "tracks/minimal-tech/03-atom.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1191,16 +1521,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1211,13 +1556,13 @@
    "title": "Active Silence",
    "genre": "minimal-tech",
    "genreLabel": "Minimal Tech",
-   "bpm": 122,
-   "key": "G# min",
-   "camelot": "1A",
-   "duration": 252.4,
+   "bpm": 125,
+   "key": "G min",
+   "camelot": "6A",
+   "duration": 369.24,
    "file": "tracks/minimal-tech/04-active-silence.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1242,16 +1587,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1262,13 +1622,13 @@
    "title": "Pixel",
    "genre": "minimal-tech",
    "genreLabel": "Minimal Tech",
-   "bpm": 123,
-   "key": "E min",
-   "camelot": "9A",
-   "duration": 250.36,
+   "bpm": 122,
+   "key": "D min",
+   "camelot": "7A",
+   "duration": 378.3,
    "file": "tracks/minimal-tech/05-pixel.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1293,16 +1653,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1313,13 +1688,13 @@
    "title": "Drop by Drop",
    "genre": "minimal-tech",
    "genreLabel": "Minimal Tech",
-   "bpm": 123,
-   "key": "G min",
-   "camelot": "6A",
-   "duration": 250.36,
+   "bpm": 124,
+   "key": "F min",
+   "camelot": "4A",
+   "duration": 372.21,
    "file": "tracks/minimal-tech/06-drop-by-drop.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1344,16 +1719,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1364,13 +1754,13 @@
    "title": "Fine Mechanics",
    "genre": "minimal-tech",
    "genreLabel": "Minimal Tech",
-   "bpm": 124,
-   "key": "D min",
-   "camelot": "7A",
-   "duration": 248.34,
+   "bpm": 126,
+   "key": "B min",
+   "camelot": "10A",
+   "duration": 366.31,
    "file": "tracks/minimal-tech/07-fine-mechanics.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1395,16 +1785,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1415,13 +1820,13 @@
    "title": "Tick Tock",
    "genre": "minimal-tech",
    "genreLabel": "Minimal Tech",
-   "bpm": 125,
-   "key": "G# min",
-   "camelot": "1A",
-   "duration": 246.36,
+   "bpm": 123,
+   "key": "F# min",
+   "camelot": "11A",
+   "duration": 375.23,
    "file": "tracks/minimal-tech/08-tick-tock.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1446,16 +1851,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1466,13 +1886,13 @@
    "title": "Thin Thread",
    "genre": "minimal-tech",
    "genreLabel": "Minimal Tech",
-   "bpm": 124,
-   "key": "D# min",
-   "camelot": "2A",
-   "duration": 248.34,
+   "bpm": 125,
+   "key": "C# min",
+   "camelot": "12A",
+   "duration": 369.24,
    "file": "tracks/minimal-tech/09-thin-thread.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1497,16 +1917,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1517,13 +1952,13 @@
    "title": "Breathe",
    "genre": "minimal-tech",
    "genreLabel": "Minimal Tech",
-   "bpm": 126,
-   "key": "E min",
-   "camelot": "9A",
-   "duration": 244.41,
+   "bpm": 124,
+   "key": "G# min",
+   "camelot": "1A",
+   "duration": 372.21,
    "file": "tracks/minimal-tech/10-breathe.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 192,
    "sections": [
     {
      "name": "intro1",
@@ -1548,16 +1983,31 @@
     {
      "name": "drop",
      "bar": 72,
+     "bars": 32
+    },
+    {
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 8
+    },
+    {
+     "name": "drop",
+     "bar": 136,
      "bars": 24
     },
     {
      "name": "outro2",
-     "bar": 96,
+     "bar": 160,
      "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 112,
+     "bar": 176,
      "bars": 16
     }
    ],
@@ -1568,13 +2018,13 @@
    "title": "Hammer",
    "genre": "schranz",
    "genreLabel": "Schranz",
-   "bpm": 150,
-   "key": "E min",
-   "camelot": "9A",
-   "duration": 231.0,
+   "bpm": 152,
+   "key": "D min",
+   "camelot": "7A",
+   "duration": 379.55,
    "file": "tracks/schranz/01-hammer.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -1599,16 +2049,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -1619,13 +2084,13 @@
    "title": "Molten Steel",
    "genre": "schranz",
    "genreLabel": "Schranz",
-   "bpm": 154,
-   "key": "B min",
-   "camelot": "10A",
-   "duration": 225.02,
+   "bpm": 155,
+   "key": "A min",
+   "camelot": "8A",
+   "duration": 372.21,
    "file": "tracks/schranz/02-molten-steel.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -1650,16 +2115,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -1670,13 +2150,13 @@
    "title": "Chainsaw",
    "genre": "schranz",
    "genreLabel": "Schranz",
-   "bpm": 158,
-   "key": "F# min",
-   "camelot": "11A",
-   "duration": 219.33,
+   "bpm": 150,
+   "key": "E min",
+   "camelot": "9A",
+   "duration": 384.6,
    "file": "tracks/schranz/03-chainsaw.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -1701,16 +2181,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -1721,13 +2216,13 @@
    "title": "Hydraulic Press",
    "genre": "schranz",
    "genreLabel": "Schranz",
-   "bpm": 150,
-   "key": "D# min",
-   "camelot": "2A",
-   "duration": 231.0,
+   "bpm": 156,
+   "key": "C min",
+   "camelot": "5A",
+   "duration": 369.83,
    "file": "tracks/schranz/04-hydraulic-press.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -1752,16 +2247,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -1772,13 +2282,13 @@
    "title": "Turbine",
    "genre": "schranz",
    "genreLabel": "Schranz",
-   "bpm": 150,
-   "key": "F min",
-   "camelot": "4A",
-   "duration": 231.0,
+   "bpm": 154,
+   "key": "G min",
+   "camelot": "6A",
+   "duration": 374.63,
    "file": "tracks/schranz/05-turbine.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -1803,16 +2313,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -1824,12 +2349,12 @@
    "genre": "schranz",
    "genreLabel": "Schranz",
    "bpm": 158,
-   "key": "B min",
-   "camelot": "10A",
-   "duration": 219.33,
+   "key": "F min",
+   "camelot": "4A",
+   "duration": 365.16,
    "file": "tracks/schranz/06-scrap-metal.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -1854,16 +2379,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -1874,13 +2414,13 @@
    "title": "Rivet",
    "genre": "schranz",
    "genreLabel": "Schranz",
-   "bpm": 150,
-   "key": "D# min",
-   "camelot": "2A",
-   "duration": 231.0,
+   "bpm": 153,
+   "key": "B min",
+   "camelot": "10A",
+   "duration": 377.07,
    "file": "tracks/schranz/07-rivet.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -1905,16 +2445,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -1925,13 +2480,13 @@
    "title": "Foundry",
    "genre": "schranz",
    "genreLabel": "Schranz",
-   "bpm": 158,
-   "key": "A min",
-   "camelot": "8A",
-   "duration": 219.33,
+   "bpm": 151,
+   "key": "F# min",
+   "camelot": "11A",
+   "duration": 382.06,
    "file": "tracks/schranz/08-foundry.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -1956,16 +2511,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -1976,13 +2546,13 @@
    "title": "White Noise",
    "genre": "schranz",
    "genreLabel": "Schranz",
-   "bpm": 150,
-   "key": "G min",
-   "camelot": "6A",
-   "duration": 231.0,
+   "bpm": 157,
+   "key": "C# min",
+   "camelot": "12A",
+   "duration": 367.48,
    "file": "tracks/schranz/09-white-noise.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2007,16 +2577,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -2027,13 +2612,13 @@
    "title": "Dead Hit",
    "genre": "schranz",
    "genreLabel": "Schranz",
-   "bpm": 154,
-   "key": "F min",
-   "camelot": "4A",
-   "duration": 225.02,
+   "bpm": 155,
+   "key": "G# min",
+   "camelot": "1A",
+   "duration": 372.21,
    "file": "tracks/schranz/10-dead-hit.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2058,16 +2643,31 @@
     {
      "name": "drop",
      "bar": 80,
-     "bars": 32
+     "bars": 40
     },
     {
-     "name": "outro2",
-     "bar": 112,
+     "name": "groove",
+     "bar": 120,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 144,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 160,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 200,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 224,
      "bars": 16
     }
    ],
@@ -2078,13 +2678,13 @@
    "title": "Sulphuric Acid",
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
-   "bpm": 146,
-   "key": "C# min",
-   "camelot": "12A",
-   "duration": 237.31,
+   "bpm": 148,
+   "key": "A min",
+   "camelot": "8A",
+   "duration": 376.82,
    "file": "tracks/hard-techno/01-sulphuric-acid.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2112,13 +2712,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2130,12 +2745,12 @@
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
    "bpm": 146,
-   "key": "C# min",
-   "camelot": "12A",
-   "duration": 237.31,
+   "key": "F min",
+   "camelot": "4A",
+   "duration": 381.97,
    "file": "tracks/hard-techno/02-bunker.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2163,13 +2778,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2180,13 +2810,13 @@
    "title": "Electric Storm",
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
-   "bpm": 145,
-   "key": "A min",
-   "camelot": "8A",
-   "duration": 238.94,
+   "bpm": 150,
+   "key": "D min",
+   "camelot": "7A",
+   "duration": 371.8,
    "file": "tracks/hard-techno/03-electric-storm.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2214,13 +2844,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2232,12 +2877,12 @@
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
    "bpm": 145,
-   "key": "F min",
-   "camelot": "4A",
-   "duration": 238.94,
+   "key": "C min",
+   "camelot": "5A",
+   "duration": 384.6,
    "file": "tracks/hard-techno/04-total-darkness.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2265,13 +2910,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2283,12 +2943,12 @@
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
    "bpm": 152,
-   "key": "C# min",
-   "camelot": "12A",
-   "duration": 227.97,
+   "key": "G min",
+   "camelot": "6A",
+   "duration": 366.92,
    "file": "tracks/hard-techno/05-red-alert.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2316,13 +2976,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2333,13 +3008,13 @@
    "title": "Secret Rave",
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
-   "bpm": 146,
-   "key": "D min",
-   "camelot": "7A",
-   "duration": 237.31,
+   "bpm": 148,
+   "key": "E min",
+   "camelot": "9A",
+   "duration": 376.82,
    "file": "tracks/hard-techno/06-secret-rave.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2367,13 +3042,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2384,13 +3074,13 @@
    "title": "Nerve",
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
-   "bpm": 145,
-   "key": "F# min",
-   "camelot": "11A",
-   "duration": 238.94,
+   "bpm": 150,
+   "key": "B min",
+   "camelot": "10A",
+   "duration": 371.8,
    "file": "tracks/hard-techno/07-nerve.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2418,13 +3108,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2435,13 +3140,13 @@
    "title": "Siren 303",
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
-   "bpm": 152,
-   "key": "D min",
-   "camelot": "7A",
-   "duration": 227.97,
+   "bpm": 149,
+   "key": "F# min",
+   "camelot": "11A",
+   "duration": 374.29,
    "file": "tracks/hard-techno/08-siren-303.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2469,13 +3174,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2486,13 +3206,13 @@
    "title": "Iron Cathedral",
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
-   "bpm": 152,
-   "key": "D min",
-   "camelot": "7A",
-   "duration": 227.97,
+   "bpm": 146,
+   "key": "C# min",
+   "camelot": "12A",
+   "duration": 381.97,
    "file": "tracks/hard-techno/09-iron-cathedral.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2520,13 +3240,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2537,13 +3272,13 @@
    "title": "Cold Fire",
    "genre": "hard-techno",
    "genreLabel": "Hard Techno",
-   "bpm": 150,
+   "bpm": 147,
    "key": "G# min",
    "camelot": "1A",
-   "duration": 231.0,
+   "duration": 379.38,
    "file": "tracks/hard-techno/10-cold-fire.mp3",
    "firstBeat": 0.0,
-   "bars": 144,
+   "bars": 232,
    "sections": [
     {
      "name": "intro1",
@@ -2571,13 +3306,28 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 128,
+     "bar": 216,
      "bars": 16
     }
    ],
@@ -2591,10 +3341,10 @@
    "bpm": 150,
    "key": "F min",
    "camelot": "4A",
-   "duration": 218.2,
+   "duration": 384.6,
    "file": "tracks/hardstyle/01-phoenix.mp3",
    "firstBeat": 0.0,
-   "bars": 136,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2622,14 +3372,29 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
-     "bars": 8
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 24
+    },
+    {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 120,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
@@ -2642,10 +3407,10 @@
    "bpm": 154,
    "key": "A min",
    "camelot": "8A",
-   "duration": 212.55,
+   "duration": 374.63,
    "file": "tracks/hardstyle/02-glory.mp3",
    "firstBeat": 0.0,
-   "bars": 136,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2673,14 +3438,29 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
-     "bars": 8
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 120,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
@@ -2693,10 +3473,10 @@
    "bpm": 148,
    "key": "D min",
    "camelot": "7A",
-   "duration": 208.17,
+   "duration": 389.79,
    "file": "tracks/hardstyle/03-untamed-spirit.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2711,27 +3491,42 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 16
+     "bars": 24
     },
     {
      "name": "break",
-     "bar": 48,
+     "bar": 56,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 64,
+     "bar": 72,
      "bars": 32
     },
     {
-     "name": "outro2",
-     "bar": 96,
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 144,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 184,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 112,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
@@ -2744,10 +3539,10 @@
    "bpm": 152,
    "key": "G min",
    "camelot": "6A",
-   "duration": 215.34,
+   "duration": 379.55,
    "file": "tracks/hardstyle/04-beyond-the-sky.mp3",
    "firstBeat": 0.0,
-   "bars": 136,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2775,14 +3570,29 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
-     "bars": 8
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 24
+    },
+    {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 120,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
@@ -2795,10 +3605,10 @@
    "bpm": 156,
    "key": "E min",
    "camelot": "9A",
-   "duration": 209.83,
+   "duration": 369.83,
    "file": "tracks/hardstyle/05-titanium-heart.mp3",
    "firstBeat": 0.0,
-   "bars": 136,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2826,14 +3636,29 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
-     "bars": 8
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 120,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
@@ -2846,10 +3671,10 @@
    "bpm": 150,
    "key": "C min",
    "camelot": "5A",
-   "duration": 205.4,
+   "duration": 384.6,
    "file": "tracks/hardstyle/06-eternal.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2864,27 +3689,42 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 16
+     "bars": 24
     },
     {
      "name": "break",
-     "bar": 48,
+     "bar": 56,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 64,
+     "bar": 72,
      "bars": 32
     },
     {
-     "name": "outro2",
-     "bar": 96,
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 144,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 184,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 112,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
@@ -2897,10 +3737,10 @@
    "bpm": 150,
    "key": "A# min",
    "camelot": "3A",
-   "duration": 218.2,
+   "duration": 384.6,
    "file": "tracks/hardstyle/07-ascension.mp3",
    "firstBeat": 0.0,
-   "bars": 136,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2928,14 +3768,29 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
-     "bars": 8
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 24
+    },
+    {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 120,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
@@ -2948,10 +3803,10 @@
    "bpm": 155,
    "key": "F# min",
    "camelot": "11A",
-   "duration": 211.18,
+   "duration": 372.21,
    "file": "tracks/hardstyle/08-legend.mp3",
    "firstBeat": 0.0,
-   "bars": 136,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -2979,14 +3834,29 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
-     "bars": 8
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 136,
+     "bars": 16
+    },
+    {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 120,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
@@ -2999,10 +3869,10 @@
    "bpm": 151,
    "key": "G# min",
    "camelot": "1A",
-   "duration": 216.76,
+   "duration": 382.06,
    "file": "tracks/hardstyle/09-night-warriors.mp3",
    "firstBeat": 0.0,
-   "bars": 136,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -3030,14 +3900,29 @@
      "bars": 32
     },
     {
-     "name": "outro2",
+     "name": "groove",
      "bar": 112,
-     "bars": 8
+     "bars": 16
+    },
+    {
+     "name": "break",
+     "bar": 128,
+     "bars": 24
+    },
+    {
+     "name": "drop",
+     "bar": 152,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 192,
+     "bars": 16
     },
     {
      "name": "outro1",
-     "bar": 120,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
@@ -3050,10 +3935,10 @@
    "bpm": 149,
    "key": "B min",
    "camelot": "10A",
-   "duration": 206.77,
+   "duration": 387.18,
    "file": "tracks/hardstyle/10-eternal-flame.mp3",
    "firstBeat": 0.0,
-   "bars": 128,
+   "bars": 240,
    "sections": [
     {
      "name": "intro1",
@@ -3068,27 +3953,42 @@
     {
      "name": "groove",
      "bar": 32,
-     "bars": 16
+     "bars": 24
     },
     {
      "name": "break",
-     "bar": 48,
+     "bar": 56,
      "bars": 16
     },
     {
      "name": "drop",
-     "bar": 64,
+     "bar": 72,
      "bars": 32
     },
     {
-     "name": "outro2",
-     "bar": 96,
+     "name": "groove",
+     "bar": 104,
+     "bars": 24
+    },
+    {
+     "name": "break",
+     "bar": 128,
      "bars": 16
     },
     {
+     "name": "drop",
+     "bar": 144,
+     "bars": 40
+    },
+    {
+     "name": "outro2",
+     "bar": 184,
+     "bars": 24
+    },
+    {
      "name": "outro1",
-     "bar": 112,
-     "bars": 16
+     "bar": 208,
+     "bars": 32
     }
    ],
    "artist": "KM 0"
